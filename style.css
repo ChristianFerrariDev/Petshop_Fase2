@@ -1,0 +1,32 @@
+/* Customizações CSS para o PetShop BigFish */
+
+/* Garantindo que as imagens dos produtos tenham todas o mesmo tamanho */
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Modificando a cor primária do Bootstrap no cabeçalho para a cor da marca */
+header.bg-primary {
+    background-color: #0056b3 !important; /* Um azul mais escuro e elegante */
+}
+
+/* Efeito de hover (quando passa o mouse) nos cards de produtos */
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+    border-color: #0056b3;
+}
+
+/* Ajustes no formulário */
+form {
+    border-top: 3px solid #0056b3;
+    padding-top: 20px;
+}
+
+h4 {
+    color: #0056b3;
+    margin-top: 15px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop BigFish</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="bg-primary text-white text-center py-4">
+        <h1>PetShop BigFish</h1>
+        <p>Tudo o que o seu pet precisa em um só lugar!</p>
+        <p id="relogio-dinamico" class="fw-bold"></p> 
+        
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark mt-3">
+            <div class="container">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link text-warning fw-bold" href="#agendamento">Agendar Atendimento</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div id="carrosselPetShop" class="carousel slide mb-5" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=1200&h=400&fit=crop" class="d-block w-100" alt="Cachorro feliz no banho">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?q=80&w=1200&h=400&fit=crop" class="d-block w-100" alt="Gatinho fofo brincando">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrosselPetShop" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carrosselPetShop" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Próximo</span>
+        </button>
+    </div>
+
+    <main class="container">
+        
+        <section id="produtos" class="mb-5">
+            <h2 class="text-center mb-4">Nosso Catálogo</h2>
+            <div class="row">
+                <article class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="cama.jpg" class="card-img-top" alt="Foto de uma Cama Pet Conforto">
+                        <div class="card-body">
+                            <h5 class="card-title">Cama Pet Conforto</h5>
+                            <p class="card-text">Cama macia e acolchoada. Ideal para cães e gatos.</p>
+                            <p class="fw-bold text-success">R$ 120,00</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="racao.jpg" class="card-img-top" alt="Foto Ração Premium Cães Adultos">
+                        <div class="card-body">
+                            <h5 class="card-title">Ração Premium - 15kg</h5>
+                            <p class="card-text">Alimento completo para cães de médio e grande porte.</p>
+                            <p class="fw-bold text-success">R$ 180,00</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="shampoo.jpg" class="card-img-top" alt="Foto de Shampoo Neutro Pet">
+                        <div class="card-body">
+                            <h5 class="card-title">Shampoo Neutro - 500ml</h5>
+                            <p class="card-text">Fórmula suave que limpa sem agredir a pele.</p>
+                            <p class="fw-bold text-success">R$ 35,00</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        <hr class="my-5">
+<section id="servicos" class="mb-5">
+            <h2 class="text-center mb-4">Nossos Serviços</h2>
+            <div class="row text-center">
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 shadow-sm border-primary">
+                        <div class="card-body">
+                            <h3 class="card-title text-primary">Banho e Tosa Completa</h3>
+                            <p class="card-text">Banho com produtos premium, tosa, corte de unhas e limpeza de ouvidos.</p>
+                            <p class="fw-bold text-success fs-5">R$ 80,00</p>
+                            <p class="text-muted small">Disponível para Tele-busca</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 shadow-sm border-primary">
+                        <div class="card-body">
+                            <h3 class="card-title text-primary">Consulta Veterinária</h3>
+                            <p class="card-text">Avaliação clínica geral do seu pet com nossos veterinários parceiros.</p>
+                            <p class="fw-bold text-success fs-5">R$ 150,00</p>
+                            <p class="text-muted small">Apenas presencial</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+        
+        <section id="agendamento" class="bg-light p-4 rounded shadow-sm mb-5">
+            <h2 class="text-center mb-4">Agende um Serviço</h2>
+            
+            <form onsubmit="validarFormulario(event)">
+                <h4>1. Dados do Cliente</h4>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label">Nome Completo:</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">E-mail:</label>
+                        <input type="email" class="form-control" id="email" placeholder="exemplo@email.com" required>
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-md-4">
+                        <label class="form-label">CPF:</label>
+                        <input type="text" class="form-control" placeholder="000.000.000-00" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">Telefone:</label>
+                        <input type="tel" class="form-control" placeholder="(00) 00000-0000" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label d-block">Sexo:</label>
+                        <div class="form-check form-check-inline mt-2">
+                            <input class="form-check-input" type="radio" name="sexo" value="M" required> Masculino
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="sexo" value="F"> Feminino
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-4">
+                    <label class="form-label">Endereço Completo:</label>
+                    <input type="text" class="form-control" placeholder="Rua, Número, Bairro" required>
+                </div>
+
+                <h4>2. Dados do Pet</h4>
+                <div class="row mb-4">
+                    <div class="col-md-4">
+                        <label class="form-label">Nome do Pet:</label>
+                        <input type="text" class="form-control" placeholder="Nome do animal" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">Raça:</label>
+                        <input type="text" class="form-control" placeholder="Ex: Poodle, SRD" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">Idade (anos):</label>
+                        <input type="number" class="form-control" min="0" max="30" placeholder="0" required>
+                    </div>
+                </div>
+
+                <h4>3. Serviço e Agendamento</h4>
+                <div class="row mb-4">
+                    <div class="col-md-4">
+                        <label class="form-label fw-bold">Selecione o Serviço:</label><br>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="Banho"> Banho
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="Tosa"> Tosa
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label fw-bold">Método de Transporte:</label><br>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="transporte" value="tele-busca" required> Tele-busca (Buscamos em casa)
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="transporte" value="entrega"> Entrega do pet no local pelo tutor
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label fw-bold">Data e Hora:</label>
+                        <input type="date" class="form-control mb-2" required>
+                        <input type="time" class="form-control" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg w-100">Confirmar Agendamento</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p>&copy; 2026 PetShop BigFish - Todos os direitos reservados.</p>
+        <p>Desenvolvido por: Christian Custodio Ferrari Alves</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
