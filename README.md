@@ -32,7 +32,7 @@ De acordo com o escopo do projeto, as seguintes implementações foram realizada
 * **JavaScript:** Manipulação do DOM e lógicas temporais/eventos.
 
 ## Links do Projeto
-* **Repositório (Código-fonte):**
+* **Repositório (Código-fonte):** https://github.com/ChristianFerrariDev/Petshop_Fase2
 * **Site Publicado (GitHub Pages):** https://christianferraridev.github.io/Petshop_Fase2/
 
 ---
