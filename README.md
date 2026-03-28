@@ -33,7 +33,7 @@ De acordo com o escopo do projeto, as seguintes implementações foram realizada
 
 ## Links do Projeto
 * **Repositório (Código-fonte):**
-* **Site Publicado (GitHub Pages):** 
+* **Site Publicado (GitHub Pages):** https://christianferraridev.github.io/Petshop_Fase2/
 
 ---
 **Desenvolvido por:** Christian Custodio Ferrari Alves
